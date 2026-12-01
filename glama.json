@@ -1,0 +1,11 @@
+{
+ "description": "I collect new business filings from Secretary of State records, and this server is the Pennsylvania slice of that collection: 2,386,129 filings, searchable by how new they are, by industry category, and by what a new business is likely to need next. It runs on my New Business Filings API. Bring your own key; free keys are self serve.",
+ "maintainers": [
+  "second-desk-data"
+ ],
+ "name": "Pennsylvania New Businesses",
+ "server": {
+  "entry_point": "mcp_server.py",
+  "transport": "stdio"
+ }
+}
